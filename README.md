@@ -139,9 +139,9 @@ Inter-annotator agreement on the same test set (blind second labeler): category 
 │   │   └── categoraize-dataset/    # review material
 │   ├── tests/                      # algorithm, NLP, and summarizer tests
 │   └── pyproject.toml
-├── docs/plans/                     # implementation and deployment plans
+├── docs/plans/                     # implementation plans
 ├── docker/                         # Dockerfiles (inherited, extended)
-├── NORTHFLANK_DEPLOYMENT.md        # deployment guide
+├── docs/plans/                     # implementation plans
 └── README.md                       # this file
 ```
 
@@ -172,7 +172,7 @@ Follow the upstream Inbox Zero setup guide at [docs.getinboxzero.com](https://do
 
 ### Deployment
 
-See [NORTHFLANK_DEPLOYMENT.md](NORTHFLANK_DEPLOYMENT.md).
+CategorAIze is being deployed through Google Cloud Run. Configure `NLP_SERVICE_URL` and `NLP_SERVICE_TOKEN` in the web application's environment so it can connect to the deployed intelligence service.
 
 ---
 
